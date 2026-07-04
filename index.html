@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Les Délices de Lin — Home-Baked Cookies &amp; Cakes</title>
+  <meta name="description" content="Home-baked cookie boxes and cakes, made with love and shared for joy. Matcha white choc, hand-iced Christmas sugar cookies, classic chocolate chip and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Nunito+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='42' fill='%23d2a25c'/><circle cx='38' cy='40' r='6' fill='%234a3020'/><circle cx='60' cy='58' r='6' fill='%234a3020'/><circle cx='55' cy='34' r='5' fill='%234a3020'/><circle cx='38' cy='62' r='5' fill='%234a3020'/></svg>">
+</head>
+<body>
+
+  <!-- ======= Header ======= -->
+  <header class="site-header" id="top">
+    <a class="brand" href="#top">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="#d2a25c"/><circle cx="38" cy="40" r="6" fill="#4a3020"/><circle cx="60" cy="58" r="6" fill="#4a3020"/><circle cx="55" cy="34" r="5" fill="#4a3020"/><circle cx="38" cy="62" r="5" fill="#4a3020"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">Les Délices de Lin</span>
+        <span class="brand-tag">home-baked &amp; shared with love</span>
+      </span>
+    </a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#cookies">Cookie Boxes</a>
+      <a href="#cakes">Cakes &amp; Bakes</a>
+      <a href="#story">Our Story</a>
+      <a href="#how">How to Order</a>
+    </nav>
+    <button class="cart-btn" id="cartBtn" aria-label="Open basket">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M4 10h16l-1.5 10.5a1.5 1.5 0 0 1-1.5 1.3H7a1.5 1.5 0 0 1-1.5-1.3L4 10z"/>
+        <path d="M8 10V7a4 4 0 0 1 8 0v3"/>
+      </svg>
+      <span>Basket</span>
+      <span class="cart-count" id="cartCount" hidden>0</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- ======= Hero + Unboxing ======= -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="hero-kicker">from our little oven, with love</p>
+        <h1>A box of happiness,<br><em>baked just for you</em></h1>
+        <p class="hero-lede">
+          Small-batch cookies and cakes, baked at home and wrapped in kraft &amp; twine.
+          No factory, no fuss — just the simple joy of sharing something sweet.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#cookies">Shop cookie boxes</a>
+          <a class="btn btn-ghost" href="#story">Why we bake</a>
+        </div>
+      </div>
+
+      <div class="unbox-wrap">
+        <div class="unbox-scene" id="unboxScene" aria-label="Animated cookie box opening to reveal three flavours">
+          <!-- cookies that rise out of the box -->
+          <div class="unbox-cookie cookie-matcha">
+            <div class="cookie-float">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <path d="M60 8c15 0 29 5 38 15s14 22 13 37c-1 16-8 28-19 37s-24 13-35 12-24-6-33-16S9 69 10 55 18 28 28 19 45 8 60 8z" fill="#9dba8b"/>
+                <path d="M60 14c13 0 25 4 33 13s12 19 11 32c-1 14-7 24-16 32s-21 11-31 10-21-5-29-14-11-17-10-29 6-23 15-31 15-13 27-13z" fill="#a9c599" opacity=".7"/>
+                <rect x="36" y="34" width="14" height="12" rx="4" fill="#fff6e8" transform="rotate(-12 43 40)"/>
+                <rect x="68" y="30" width="12" height="11" rx="4" fill="#fff6e8" transform="rotate(15 74 35)"/>
+                <rect x="52" y="58" width="15" height="12" rx="4" fill="#fff6e8" transform="rotate(-6 59 64)"/>
+                <rect x="76" y="66" width="12" height="10" rx="4" fill="#fff6e8" transform="rotate(20 82 71)"/>
+                <rect x="30" y="66" width="11" height="10" rx="4" fill="#fff6e8" transform="rotate(8 35 71)"/>
+                <circle cx="58" cy="26" r="2.2" fill="#7d9c6d"/><circle cx="82" cy="50" r="2.2" fill="#7d9c6d"/>
+                <circle cx="44" cy="52" r="2" fill="#7d9c6d"/><circle cx="64" cy="84" r="2.2" fill="#7d9c6d"/>
+              </svg>
+              <span class="cookie-tag">Matcha &amp; White Choc</span>
+            </div>
+          </div>
+
+          <div class="unbox-cookie cookie-sugar">
+            <div class="cookie-float">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <path d="M60 6l13 27 30 4-22 21 6 30-27-15-27 15 6-30L17 37l30-4z" fill="#e8c87e"/>
+                <path d="M60 16l10 21 23 3-17 16 4 23-20-11-20 11 4-23-17-16 23-3z" fill="none" stroke="#fff6e8" stroke-width="4" stroke-linejoin="round"/>
+                <circle cx="60" cy="55" r="3" fill="#b5533c"/>
+                <circle cx="47" cy="47" r="2.4" fill="#7d9c6d"/>
+                <circle cx="73" cy="47" r="2.4" fill="#b5533c"/>
+                <circle cx="52" cy="68" r="2.4" fill="#b5533c"/>
+                <circle cx="68" cy="68" r="2.4" fill="#7d9c6d"/>
+              </svg>
+              <span class="cookie-tag">Christmas Sugar Cookies</span>
+            </div>
+          </div>
+
+          <div class="unbox-cookie cookie-choc">
+            <div class="cookie-float">
+              <svg viewBox="0 0 120 120" aria-hidden="true">
+                <path d="M60 8c16 0 30 6 39 17s12 24 10 38-10 25-21 32-25 10-38 6-23-13-29-25-7-27 0-40S44 8 60 8z" fill="#d2a25c"/>
+                <path d="M60 14c14 0 26 5 34 15s10 21 8 33-9 21-18 27-22 9-33 6-20-12-25-22-6-23 0-34S47 14 60 14z" fill="#dbb06f" opacity=".7"/>
+                <circle cx="44" cy="42" r="7" fill="#4a3020"/>
+                <circle cx="72" cy="36" r="6" fill="#4a3020"/>
+                <circle cx="62" cy="62" r="7" fill="#4a3020"/>
+                <circle cx="38" cy="68" r="5.5" fill="#4a3020"/>
+                <circle cx="82" cy="62" r="5.5" fill="#4a3020"/>
+                <circle cx="56" cy="88" r="5" fill="#4a3020"/>
+              </svg>
+              <span class="cookie-tag">Classic Chocolate Chip</span>
+            </div>
+          </div>
+
+          <!-- crumbs / sparkles -->
+          <span class="crumb crumb-1" aria-hidden="true"></span>
+          <span class="crumb crumb-2" aria-hidden="true"></span>
+          <span class="crumb crumb-3" aria-hidden="true"></span>
+          <span class="crumb crumb-4" aria-hidden="true"></span>
+          <span class="crumb crumb-5" aria-hidden="true"></span>
+
+          <!-- the kraft box -->
+          <div class="box" aria-hidden="true">
+            <div class="box-lid">
+              <span class="box-lid-face"></span>
+            </div>
+            <div class="box-inside"></div>
+            <div class="box-front">
+              <span class="box-stamp">
+                <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="#8a6a4f" stroke-width="3" stroke-dasharray="6 5"/><circle cx="50" cy="50" r="30" fill="#d2a25c"/><circle cx="42" cy="44" r="4" fill="#4a3020"/><circle cx="58" cy="56" r="4" fill="#4a3020"/><circle cx="55" cy="40" r="3.4" fill="#4a3020"/></svg>
+              </span>
+              <span class="box-label">Les Délices de Lin</span>
+              <span class="box-sublabel">baked with love · handle with joy</span>
+              <span class="box-twine"></span>
+            </div>
+          </div>
+        </div>
+        <button class="btn btn-seal" id="unboxBtn" type="button">Open the box ♥</button>
+      </div>
+    </section>
+
+    <!-- ======= Story ======= -->
+    <section class="story" id="story">
+      <div class="story-inner">
+        <p class="section-kicker">our story</p>
+        <h2>We bake for the love of sharing</h2>
+        <p>
+          Les Délices de Lin began the way all good things do — with an oven warming up on a
+          quiet afternoon and one batch too many to keep. This isn't a factory or a franchise;
+          it's a hobby that got a little out of hand, in the best possible way.
+        </p>
+        <p>
+          Every box is mixed, baked, iced and tied by hand, because we believe a little
+          home-baked something can add a spoonful of happiness to anyone's day.
+          When you share one of our boxes, you're sharing that love too.
+        </p>
+        <div class="story-values">
+          <div class="value"><span class="value-icon">🥣</span><strong>Small batches</strong><span>baked fresh to order, never stocked</span></div>
+          <div class="value"><span class="value-icon">🎀</span><strong>Rustic wrapping</strong><span>kraft boxes, baker's twine &amp; a handwritten note</span></div>
+          <div class="value"><span class="value-icon">💛</span><strong>Made to share</strong><span>because happiness tastes better together</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Cookie boxes ======= -->
+    <section class="shop-section" id="cookies">
+      <p class="section-kicker">signature bakes</p>
+      <h2>Cookie Boxes</h2>
+      <p class="section-lede">Our three beloved flavours, nestled in kraft boxes and tied with twine. Choose a box of 6 or 12 — or try all three in the Sharing Trio.</p>
+      <div class="product-grid" id="cookieGrid"></div>
+    </section>
+
+    <!-- ======= Cakes & bakes ======= -->
+    <section class="shop-section alt" id="cakes">
+      <p class="section-kicker">from the same little oven</p>
+      <h2>Cakes &amp; Bakes</h2>
+      <p class="section-lede">Loaves, cakes and traybakes for slow mornings and shared afternoons.</p>
+      <div class="product-grid" id="cakeGrid"></div>
+    </section>
+
+    <!-- ======= How to order ======= -->
+    <section class="how" id="how">
+      <p class="section-kicker">simple as</p>
+      <h2>How to Order</h2>
+      <div class="how-steps">
+        <div class="how-step"><span class="how-num">1</span><strong>Fill your basket</strong><p>Pick your boxes and bakes, choose your sizes.</p></div>
+        <div class="how-step"><span class="how-num">2</span><strong>Send your order</strong><p>Checkout sends us your order by WhatsApp or email — we'll confirm within a day.</p></div>
+        <div class="how-step"><span class="how-num">3</span><strong>Baked fresh for you</strong><p>We bake to order. Allow 2–3 days, then collect or have it delivered.</p></div>
+      </div>
+      <p class="how-note">Because everything is baked at home in small batches, weekly slots are limited — order early for weekends and holidays! 🎄</p>
+    </section>
+  </main>
+
+  <!-- ======= Footer ======= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <p class="footer-brand">Les Délices de Lin</p>
+        <p class="footer-line">Home-baked cookies &amp; cakes · made with love, shared for joy</p>
+      </div>
+      <div class="footer-contact">
+        <a id="footerWhatsapp" href="#">WhatsApp us</a>
+        <a id="footerEmail" href="#">Email us</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+    <p class="footer-fine">A little hobby bakery. Everything is prepared in a home kitchen — please mention allergies when ordering (contains gluten, dairy, eggs; may contain nuts).</p>
+  </footer>
+
+  <!-- ======= Cart drawer ======= -->
+  <div class="drawer-overlay" id="drawerOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Your basket" aria-hidden="true">
+    <div class="drawer-head">
+      <h3>Your basket</h3>
+      <button class="drawer-close" id="drawerClose" aria-label="Close basket">×</button>
+    </div>
+    <div class="drawer-items" id="drawerItems"></div>
+    <div class="drawer-foot">
+      <div class="drawer-total"><span>Total</span><strong id="drawerTotal">Rs 0</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn">Place your order</button>
+      <p class="drawer-note">No payment online — we confirm your order personally and arrange payment on collection or delivery.</p>
+    </div>
+  </aside>
+
+  <!-- ======= Checkout modal ======= -->
+  <div class="modal-overlay" id="checkoutModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <button class="drawer-close modal-close" id="modalClose" aria-label="Close">×</button>
+      <h3 id="checkoutTitle">Almost there!</h3>
+      <p class="modal-lede">Tell us who the treats are for and how to reach you — we'll confirm your order personally.</p>
+      <form id="checkoutForm">
+        <label>Your name <input type="text" name="name" required placeholder="e.g. Marie L."></label>
+        <label>Phone / WhatsApp <input type="tel" name="phone" required placeholder="+230 5XXX XXXX"></label>
+        <label>Collection or delivery?
+          <select name="method">
+            <option>Collection</option>
+            <option>Delivery (we'll confirm the fee)</option>
+          </select>
+        </label>
+        <label>When do you need it? <input type="date" name="date"></label>
+        <label>A note for us <textarea name="notes" rows="2" placeholder="Allergies, gift message, special requests…"></textarea></label>
+        <div class="modal-actions">
+          <button type="submit" class="btn btn-primary" data-send="whatsapp">Send via WhatsApp</button>
+          <button type="submit" class="btn btn-ghost" data-send="email">Send by email</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
